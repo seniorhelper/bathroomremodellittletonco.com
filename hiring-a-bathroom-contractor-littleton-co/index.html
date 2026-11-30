@@ -2054,7 +2054,7 @@ section { padding: clamp(70px, 9vw, 130px) 0; position: relative; }
     <div class="footer-inner">
       <div class="footer-brand">
         <div class="bbb-fbrand"><img src="/images/bathroom-remodel-littleton-co-logo.webp" alt="Bathroom Remodel Littleton CO logo" width="280" height="128" loading="lazy" decoding="async"><div class="bbb-fcard"><a class="bbb-seal bbb-f" href="https://www.bbb.org/us/co/denver/profile/walk-in-tubs/aging-safely-walk-in-tubs-1296-90145069/#sealclick" target="_blank" rel="nofollow noopener" aria-label="BBB Accredited Business: Aging Safely Walk in Tubs"><img src="https://seal-alaskaoregonwesternwashington.bbb.org/seals/blue-seal-200-65-bbb-90145069.png" width="200" height="65" alt="Aging Safely Walk in Tubs BBB Business Review" loading="lazy" decoding="async"></a><b>BBB Accredited Business</b></div></div>
-        <p>Bathroom and shower remodels in Littleton, Colorado by Aging Safely Baths: in business since 2011, BBB A+ accredited since 2012.</p>
+        <p>Bathroom and shower remodels in Littleton, Colorado by Aging Safely Baths: in business since 2012, BBB A+ accredited since 2012.</p>
         <p style="margin-top: 14px; font-family: var(--f-mono); font-size: 13px;"><a href="tel:18887792284" style="color: var(--teal-900);">1-888-779-2284</a></p>
       </div>
       <div class="footer-col">
@@ -2161,7 +2161,7 @@ section { padding: clamp(70px, 9vw, 130px) 0; position: relative; }
         </div>
         <div class="modal-perk">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
-          Since 2011
+          Since 2012
         </div>
         <div class="modal-perk">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
@@ -2316,7 +2316,7 @@ section { padding: clamp(70px, 9vw, 130px) 0; position: relative; }
 })();
 
 // ============================================================================
-// FORM HANDLING, 7-layer spam stack + JS-assembled endpoint
+// FORM HANDLING, 7-layer spam stack + own lead server
 // Layers: (1) endpoint never in HTML  (2) four honeypots  (3) time trap ≥4s
 //         (4) math captcha  (5) spam keyword filter  (6) js_check field
 //         (7) link/unicode filter on free text
@@ -2326,10 +2326,7 @@ section { padding: clamp(70px, 9vw, 130px) 0; position: relative; }
 
   // --- Layer 1: endpoint assembled at submit time, never present in markup ---
   function buildEndpoint() {
-    const host = ['forms', 'ubmit', '.co'].join('');
-    const user = ['inf', 'o'].join('');
-    const domain = ['eyeto', 'ad', '.com'].join('');
-    return 'https://' + host + '/ajax/' + user + String.fromCharCode(64) + domain;
+    return ['https://clients', '.eyetoad.com', '/lead/', 'send.php'].join('');
   }
 
   // --- Populate lead-source notation fields ---
@@ -2465,14 +2462,20 @@ section { padding: clamp(70px, 9vw, 130px) 0; position: relative; }
 
     const data = new FormData(form);
     traps.forEach(t => data.delete(t));
+    data.append('site', location.hostname.replace(/^www\./, ''));
+    data.append('page', location.pathname.slice(0, 300));
+    data.append('_subject', 'New lead - ' + location.hostname.replace(/^www\./, ''));
+    data.append('lead_device', window.innerWidth < 760 ? 'phone' : 'desktop');
 
     try {
       const res = await fetch(buildEndpoint(), {
         method: 'POST',
         body: data,
-        headers: { 'Accept': 'application/json' }
+        headers: { 'Accept': 'application/json' },
+        credentials: 'omit'
       });
-      if (!res.ok) throw new Error('HTTP ' + res.status);
+      const out = await res.json().catch(() => ({}));
+      if (!res.ok || !out || !out.ok) throw new Error('HTTP ' + res.status);
       showSuccess(kind);
     } catch (err) {
       if (btn) { btn.disabled = false; btn.innerHTML = btnHTML; }
