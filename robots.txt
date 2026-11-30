@@ -78,4 +78,10 @@ Allow: /
 User-agent: Timpibot
 Allow: /
 
+User-agent: Googlebot
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
 Sitemap: https://bathroomremodellittletonco.com/sitemap.xml

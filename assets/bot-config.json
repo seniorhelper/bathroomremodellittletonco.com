@@ -1,0 +1,251 @@
+{
+ "character": {
+  "name": "Tilda",
+  "role": "Littleton bathroom planning guide",
+  "greeting": "Hi, I'm Tilda. I know Littleton bathrooms, from permits to curbless showers. What are you planning?",
+  "bubble": "Planning a Littleton bathroom? I'm Tilda. Ask away.",
+  "colors": {
+   "skin": "#e0b18f",
+   "hair": "#7a4a2a",
+   "outfit": "#0f5257",
+   "accent": "#e2725b"
+  },
+  "hairStyle": "ponytail",
+  "accessory": "scarf",
+  "faceShape": "heart"
+ },
+ "phone": "1-888-779-2284",
+ "quoteUrl": "/#consultation",
+ "quickReplies": [
+  "Do I need a permit?",
+  "Curbless shower?",
+  "How do quotes work?",
+  "Condo or townhome?",
+  "Talk to a person"
+ ],
+ "fallbackReplies": [
+  "Do I need a permit?",
+  "Curbless shower?",
+  "How do quotes work?",
+  "Talk to a person"
+ ],
+ "siteKB": [
+  {
+   "id": "lt-permit",
+   "patterns": [
+    "do i need a permit in littleton",
+    "littleton building permit",
+    "permit for bathroom remodel littleton",
+    "etrakit"
+   ],
+   "answer": "Inside City of Littleton limits, most work beyond paint and accessories needs a permit, applied for through eTRAKiT. A Littleton mailing address can also fall under Arapahoe, Jefferson or Douglas County. Our <a href=\"/bathroom-remodel-permits-littleton-co/\">Littleton permit guide</a> shows how to tell.",
+   "followups": [
+    "Which county am I in?",
+    "Curbless shower?"
+   ]
+  },
+  {
+   "id": "lt-jurisdiction",
+   "patterns": [
+    "which county am i in",
+    "city or county permit",
+    "highlands ranch permit",
+    "ken caryl permit",
+    "unincorporated littleton"
+   ],
+   "answer": "Look up your address on your county assessor's site. Highlands Ranch and Roxborough Park are usually Douglas County; Ken Caryl and most of Columbine are usually Jefferson County. See the table on our <a href=\"/bathroom-remodel-permits-littleton-co/\">permit page</a>.",
+   "followups": [
+    "Do I need a permit?"
+   ]
+  },
+  {
+   "id": "lt-curbless",
+   "patterns": [
+    "curbless shower",
+    "zero threshold shower",
+    "no step shower",
+    "flush entry shower",
+    "roll in shower littleton"
+   ],
+   "answer": "A curbless shower needs the shower floor set lower than the room, so what's under the bathroom matters: basement, crawlspace, slab or living space. Try the floor check on our <a href=\"/curbless-shower-littleton-co/\">curbless shower guide</a>.",
+   "followups": [
+    "Low threshold instead?",
+    "Do I need a permit?"
+   ],
+   "priority": 1
+  },
+  {
+   "id": "lt-low-threshold",
+   "patterns": [
+    "low threshold instead",
+    "low threshold base",
+    "roll in base",
+    "small lip shower"
+   ],
+   "answer": "A molded roll-in base sits on your existing floor with a very low front lip. It usually installs in one day in most homes, with no structural work. It's a good fit for many walkers and caregivers. See the comparison on our <a href=\"/curbless-shower-littleton-co/#low-threshold\">curbless page</a>.",
+   "followups": [
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "lt-slab",
+   "patterns": [
+    "concrete slab",
+    "basement floor",
+    "cut the slab",
+    "floating slab",
+    "swelling soil"
+   ],
+   "answer": "Front Range basements often have floating slabs because of swelling soils, so a new shower drain should be detailed to allow some movement. Watch for radon pipes too. Details are on our <a href=\"/curbless-shower-littleton-co/#slab\">curbless guide</a>.",
+   "followups": [
+    "Curbless shower?"
+   ]
+  },
+  {
+   "id": "lt-condo",
+   "patterns": [
+    "condo",
+    "townhome",
+    "hoa approval",
+    "association approval",
+    "shared pipes"
+   ],
+   "answer": "Condos and townhomes need the association's written OK, a permit, and a plan for shared water shutoffs. Our <a href=\"/condo-townhome-bathroom-remodel-littleton-co/\">Littleton condo and townhome guide</a> covers the steps and your fair housing rights.",
+   "followups": [
+    "Do I need a permit?"
+   ]
+  },
+  {
+   "id": "lt-hoa-house",
+   "patterns": [
+    "hoa single family",
+    "covenants",
+    "architectural review",
+    "does my hoa care"
+   ],
+   "answer": "In most single-family Littleton neighborhoods, the HOA reviews outside changes, not the bathroom itself. Check covenants for work hours, parking and dumpster rules, and file a request if a window or exterior vent changes.",
+   "followups": [
+    "Condo or townhome?"
+   ]
+  },
+  {
+   "id": "lt-contractor",
+   "patterns": [
+    "hire a contractor littleton",
+    "contractor license littleton",
+    "check a contractor",
+    "contractor insurance"
+   ],
+   "answer": "Contractors working inside City of Littleton limits must be licensed with the city. Our <a href=\"/hiring-a-bathroom-contractor-littleton-co/\">Littleton contractor checklist</a> covers license classes, insurance and the lead-safe rule for older homes.",
+   "followups": [
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "lt-cost",
+   "patterns": [
+    "how much does it cost",
+    "bathroom remodel cost littleton",
+    "price of a shower remodel",
+    "cost of remodel"
+   ],
+   "answer": "We don't publish installed prices, because every bathroom is different. Our <a href=\"/bathroom-remodel-cost-littleton-co/\">Littleton cost guide</a> explains what moves the price, and you can get a free, itemized quote at {phone} or {quote}.",
+   "followups": [
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "lt-bathtub",
+   "patterns": [
+    "replace my bathtub",
+    "get rid of the tub",
+    "bathtub replacement",
+    "old tub"
+   ],
+   "answer": "You can replace a hard-to-climb tub with a low-step shower, a roll-in shower or a walk-in tub. Compare them on our <a href=\"/bathtub-replacement-littleton-co/\">bathtub replacement page</a>.",
+   "followups": [
+    "Walk-in tub or shower?"
+   ]
+  },
+  {
+   "id": "lt-aging",
+   "patterns": [
+    "aging in place",
+    "stay in my home",
+    "accessible bathroom littleton",
+    "for my parents"
+   ],
+   "answer": "Most aging-in-place bathrooms are a smart tub swap, grab bars anchored to solid backing, a seat, a handheld shower and good light. Our <a href=\"/aging-in-place-bathroom-remodel-littleton-co/\">aging-in-place guide</a> lists Colorado help programs too.",
+   "followups": [
+    "Help paying?",
+    "Curbless shower?"
+   ]
+  },
+  {
+   "id": "lt-crestline",
+   "patterns": [
+    "crestline",
+    "wall panels",
+    "panel colors",
+    "shower wall system"
+   ],
+   "answer": "Crestline wall systems from Bestbath come in several stone and marble looks. See them on our <a href=\"/shower-remodel-littleton-co/\">Littleton shower remodel page</a>.",
+   "followups": [
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "lt-help-pay",
+   "patterns": [
+    "help paying littleton",
+    "colorado medicaid home modification",
+    "health first colorado",
+    "grants colorado"
+   ],
+   "answer": "Some Coloradans may qualify for help, such as Health First Colorado waiver home modifications or the VA's HISA grant. Nothing is guaranteed. Our <a href=\"/aging-in-place-bathroom-remodel-littleton-co/\">aging-in-place guide</a> lists programs with sources.",
+   "followups": [
+    "VA help for veterans?"
+   ]
+  },
+  {
+   "id": "lt-older-home",
+   "patterns": [
+    "old house near main street",
+    "older littleton home",
+    "plaster walls",
+    "lead paint"
+   ],
+   "answer": "Older homes near downtown often have small bathrooms, narrow doors and plaster walls. If the home was built before 1978, a paid contractor must follow the EPA lead-safe rule. See our <a href=\"/hiring-a-bathroom-contractor-littleton-co/\">contractor checklist</a>.",
+   "followups": [
+    "Curbless shower?"
+   ]
+  },
+  {
+   "id": "lt-falls",
+   "patterns": [
+    "why change the bathroom",
+    "fall risk bathroom",
+    "is the bathroom risky"
+   ],
+   "answer": "No bathroom can be made perfectly safe. A <a href=\"https://www.cdc.gov/mmwr/preview/mmwrhtml/mm6022a1.htm\">CDC study</a> found most bathroom injuries come from falls, mostly in or near the tub or shower. A lower step-in, grab bars and a seat are designed to help reduce that risk. Ask your doctor or an occupational therapist what fits.",
+   "followups": [
+    "Curbless shower?",
+    "How do quotes work?"
+   ]
+  },
+  {
+   "id": "lt-area",
+   "patterns": [
+    "do you serve highlands ranch",
+    "service area littleton",
+    "ken caryl",
+    "centennial",
+    "columbine"
+   ],
+   "answer": "Yes. This site focuses on Littleton and nearby south-metro communities like Highlands Ranch, Ken Caryl, Centennial and Columbine, and Aging Safely Baths installs in all 50 states. Call {phone} to confirm your address.",
+   "followups": [
+    "How do quotes work?"
+   ]
+  }
+ ]
+}
