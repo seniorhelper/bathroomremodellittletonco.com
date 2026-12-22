@@ -2586,10 +2586,15 @@ section { padding: clamp(70px, 9vw, 130px) 0; position: relative; }
 (function(){
   const v = document.getElementById('heroVideo');
   if (!v) return;
-  // Start the clip only after the page has loaded, and never for visitors who ask for less motion or less data.
+  // The clip is 4 MB, so it starts only once the visitor scrolls, taps or moves the mouse,
+  // and never for visitors who ask for less motion or less data. Until then the still picture shows.
   var calm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
   var saver = navigator.connection && navigator.connection.saveData;
-  if (!calm && !saver) window.addEventListener('load', function(){ setTimeout(function(){ v.preload = 'auto'; v.load(); var pl = v.play(); if (pl && pl.catch) pl.catch(function(){}); }, 2500); });
+  if (!calm && !saver) {
+    var evs = ['pointermove','touchstart','scroll','keydown'], started = false;
+    var go = function(){ if (started) return; started = true; evs.forEach(function(e){ window.removeEventListener(e, go); }); v.preload = 'auto'; v.load(); var pl = v.play(); if (pl && pl.catch) pl.catch(function(){}); };
+    evs.forEach(function(e){ window.addEventListener(e, go, { passive: true }); });
+  }
   const START = 1.0;
   const END = 3.5;
   v.addEventListener('loadedmetadata', () => {
