@@ -14,7 +14,7 @@
 <link rel="apple-touch-icon" sizes="180x180" href="/aging-safely-apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"></noscript>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -69,8 +69,8 @@
   --teal-700: #0A4747;      /* primary deep teal */
   --teal-500: #167070;      /* mid teal */
   --teal-100: #C9E2DC;      /* soft teal wash */
-  --coral: #FF5836;         /* signature coral pop */
-  --coral-deep: #E23F1F;
+  --coral: #CC462B;         /* signature coral pop */
+  --coral-deep: #BE351A;
   --coral-soft: #FFEDE6;
   --gold: #C89B4A;          /* champagne gold */
   --gold-soft: #EBD9B5;
@@ -1407,6 +1407,7 @@ section { padding: clamp(70px, 9vw, 130px) 0; position: relative; }
 <script>(function(){function s(n,p){try{gtag('event',n,p)}catch(e){}}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a)s('phone_click',{phone_number:a.getAttribute('href').slice(4),link_text:(a.textContent||'').trim().slice(0,60)})},true);document.addEventListener('submit',function(e){var f=e.target;if(!f||f.getAttribute('role')==='search'||/search/i.test(f.id+' '+f.className+' '+(f.action||'')))return;var id=f.id||f.getAttribute('name')||f.className||'form';if(/estimat|calc/i.test(id+' '+(f.action||'')))s('estimator_use',{form_id:id});s('generate_lead',{form_id:id})},true);window.etAB=function(n,v){var k='etab_'+n,x;try{x=localStorage.getItem(k)}catch(e){}if(!x||v.indexOf(x)<0){x=v[Math.floor(Math.random()*v.length)];try{localStorage.setItem(k,x)}catch(e){}}s('ab_view',{experiment:n,variant:x});try{gtag('set','user_properties',{['ab_'+n]:x})}catch(e){}document.documentElement.setAttribute('data-ab-'+n,x);return x}})();</script>
 <style id="mobile-fix-2026-10-25">.site-logo{flex-shrink:0}@media (max-width:560px){.header-inner{gap:10px}.header-cta{gap:8px}.header-cta .btn{display:none!important}.header-phone{display:inline-flex!important;align-items:center;min-height:44px;padding:0 14px;border-radius:10px;background:var(--coral);color:#fff!important;font-size:0!important;text-decoration:none}.header-phone::after{content:"Call";font-size:15px;font-weight:600}[style*="grid-template-columns"]{grid-template-columns:minmax(0,1fr)!important}[style*="grid-template-columns"]>*{min-width:0}.contact-grid>*,.contact-info,.cd-body{min-width:0}.cd-body{overflow-wrap:anywhere}.bbb-lit .bbb-why-grid>*{min-width:0;max-width:100%}}</style>
 <style id="a11y-skip">.skip-link{position:absolute;left:-9999px;top:8px;z-index:10000;background:#fff;color:#0b3b3f;padding:10px 14px;border-radius:8px;font-weight:600}.skip-link:focus{left:12px}</style>
+<style id="a11y-fix">.cta-strip p,#estimator .wrap>p{color:#fff}nav[aria-label="Breadcrumb"] a,main p a,section p a,.wrap-tight p a,.wrap-tight li a{text-decoration:underline}</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -1415,7 +1416,7 @@ section { padding: clamp(70px, 9vw, 130px) 0; position: relative; }
 <header class="site-header" id="top">
   <div class="header-inner">
     <a href="/" class="site-logo" aria-label="Bathroom Remodel Littleton CO, Home">
-      <img src="/images/bathroom-remodel-littleton-co-logo.webp" alt="Bathroom Remodel Littleton CO logo, Aging Safely Baths" width="280" height="128">
+      <img src="/images/bathroom-remodel-littleton-co-logo.webp" alt="Bathroom Remodel Littleton CO" width="280" height="128">
     </a>
     <nav class="nav-primary" aria-label="Primary">
       <a href="/#services">Services</a>
@@ -1542,7 +1543,7 @@ section { padding: clamp(70px, 9vw, 130px) 0; position: relative; }
     <h2 style="font-size: clamp(26px, 3vw, 38px); margin: 70px 0 24px;">Jump to a section</h2>
     <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 40px;">
       <div class="footer-col">
-        <h4>Main page</h4>
+        <h4 role="heading" aria-level="3">Main page</h4>
         <ul>
           <li><a href="/#services">Services</a></li>
           <li><a href="/#crestline">Crestline shower systems</a></li>
@@ -1556,7 +1557,7 @@ section { padding: clamp(70px, 9vw, 130px) 0; position: relative; }
         </ul>
       </div>
       <div class="footer-col">
-        <h4>Shower remodel</h4>
+        <h4 role="heading" aria-level="3">Shower remodel</h4>
         <ul>
           <li><a href="/shower-remodel-littleton-co/#services">Six shower project types</a></li>
           <li><a href="/shower-remodel-littleton-co/#crestline">Crestline finishes</a></li>
@@ -1567,7 +1568,7 @@ section { padding: clamp(70px, 9vw, 130px) 0; position: relative; }
         </ul>
       </div>
       <div class="footer-col">
-        <h4>Remodel costs</h4>
+        <h4 role="heading" aria-level="3">Remodel costs</h4>
         <ul>
           <li><a href="/bathroom-remodel-cost-littleton-co/#quick-answer">The short answer</a></li>
           <li><a href="/bathroom-remodel-cost-littleton-co/#by-project">Cost by project type</a></li>
@@ -1578,7 +1579,7 @@ section { padding: clamp(70px, 9vw, 130px) 0; position: relative; }
         </ul>
       </div>
       <div class="footer-col">
-        <h4>Guides</h4>
+        <h4 role="heading" aria-level="3">Guides</h4>
         <ul>
           <li><a href="/bathroom-remodel-permits-littleton-co/">Remodel permits in Littleton</a></li>
           <li><a href="/bathroom-remodel-permits-littleton-co/#area-picker">Permit office and HOA area picker</a></li>
@@ -1595,7 +1596,7 @@ section { padding: clamp(70px, 9vw, 130px) 0; position: relative; }
         </ul>
       </div>
       <div class="footer-col">
-        <h4>Machine-readable</h4>
+        <h4 role="heading" aria-level="3">Machine-readable</h4>
         <ul>
           <li><a href="/sitemap.xml">XML sitemap</a></li>
           <li><a href="/llms.txt">llms.txt</a></li>
@@ -1613,11 +1614,11 @@ section { padding: clamp(70px, 9vw, 130px) 0; position: relative; }
     <div class="footer-inner">
       <div class="footer-brand">
         <div class="bbb-fbrand"><img src="/images/bathroom-remodel-littleton-co-logo.webp" alt="Bathroom Remodel Littleton CO logo" width="280" height="128" loading="lazy" decoding="async"><div class="bbb-fcard"><a class="bbb-seal bbb-f" href="https://www.bbb.org/us/co/denver/profile/walk-in-tubs/aging-safely-walk-in-tubs-1296-90145069/#sealclick" target="_blank" rel="nofollow noopener" aria-label="BBB Accredited Business: Aging Safely Walk in Tubs"><img src="https://seal-alaskaoregonwesternwashington.bbb.org/seals/blue-seal-200-65-bbb-90145069.png" width="200" height="65" alt="Aging Safely Walk in Tubs BBB Business Review" loading="lazy" decoding="async"></a><b>BBB Accredited Business</b></div></div>
-        <p>Bathroom and shower remodels in Littleton, Colorado by Aging Safely Baths: in business since 2012, BBB A+ accredited since 2012.</p>
+        <p>Bathroom and shower remodels in Littleton, Colorado by Aging Safely Baths: in business since 2011, BBB A+ accredited since 2012.</p>
         <p style="margin-top: 14px; font-family: var(--f-mono); font-size: 13px;"><a href="tel:18887792284" style="color: var(--teal-900);">1-888-779-2284</a></p>
       </div>
       <div class="footer-col">
-        <h4>Services</h4>
+        <h4 role="heading" aria-level="3">Services</h4>
         <ul>
           <li><a href="/shower-remodel-littleton-co/">Shower Remodel Littleton</a></li>
           <li><a href="/bathroom-remodel-cost-littleton-co/">Remodel Cost Guide</a></li>
@@ -1638,7 +1639,7 @@ section { padding: clamp(70px, 9vw, 130px) 0; position: relative; }
         </ul>
       </div>
       <div class="footer-col">
-        <h4>Service Area</h4>
+        <h4 role="heading" aria-level="3">Service Area</h4>
         <ul>
           <li>Littleton (all ZIPs)</li>
           <li>Highlands Ranch</li>
@@ -1650,7 +1651,7 @@ section { padding: clamp(70px, 9vw, 130px) 0; position: relative; }
         </ul>
       </div>
       <div class="footer-col">
-        <h4>Related Sites</h4>
+        <h4 role="heading" aria-level="3">Related Sites</h4>
         <ul>
           <li><a href="https://agingsafelybaths.com" rel="nofollow">Aging Safely Baths</a></li>
           <li><a href="https://showers4less.com" rel="nofollow">Showers4Less (supply only)</a></li>
@@ -1674,8 +1675,8 @@ section { padding: clamp(70px, 9vw, 130px) 0; position: relative; }
     <button class="modal-close" aria-label="Close" onclick="closePopup()">&times;</button>
     <div id="popupFields">
       <span class="modal-eyebrow">Free · No Obligation</span>
-      <h3 id="popupTitle">Get 60 minutes with a designer. Free.</h3>
-      <p>Real Best Bath samples. Fixed written quote before we leave. Just your name and phone to start.</p>
+      <h3 id="popupTitle">Get a free written quote.</h3>
+      <p>Send two photos or call. Just your name and phone to start.</p>
       <form id="popupForm" novalidate>
             <input type="hidden" name="promo" value="">
         <input type="hidden" name="_subject" value="POPUP: Littleton CO Bathroom Consultation Request">
@@ -1713,7 +1714,7 @@ section { padding: clamp(70px, 9vw, 130px) 0; position: relative; }
         <button type="submit" class="btn btn-primary form-submit">Book My Free Consultation</button>
         <div class="form-error" id="popupError"></div>
         <p class="form-note">By submitting you agree to a callback about your project. No spam.</p>
-      <p class="form-consent" style="font-size:14px;line-height:1.4;margin:.6em 0 0">By sending this form, you agree to our <a href="/privacy/">Privacy Policy</a> and that a person from Aging Safely Baths may call or email you about your request.</p></form>
+      <p class="form-consent" style="font-size:14px;line-height:1.4;margin:.6em 0 0">By sending this form, you agree to our <a href="/privacy/">Privacy Policy</a> and that a person from Aging Safely Baths may call or email you about your request. Consent is not a condition of purchase.</p></form>
       <div class="modal-perks">
         <div class="modal-perk">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
@@ -1721,7 +1722,7 @@ section { padding: clamp(70px, 9vw, 130px) 0; position: relative; }
         </div>
         <div class="modal-perk">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
-          Since 2012
+          Since 2011
         </div>
         <div class="modal-perk">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6L9 17l-5-5"/></svg>
@@ -2115,6 +2116,6 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
 document.querySelectorAll('a.eml[data-a][data-b]').forEach(function(a){try{var e=atob(a.getAttribute('data-a'))+String.fromCharCode(64)+atob(a.getAttribute('data-b'));a.href='mailto:'+e;a.textContent=e;}catch(x){}});
 </script>
 <script src="/assets/a11y.js?v=1" defer></script>
-<script src="/assets/bot.js?v=1" defer data-config="/assets/bot-config.json?v=1" data-core="/assets/bot-core.json?v=1"></script>
+<script src="/assets/bot.js?v=2" defer data-config="/assets/bot-config.json?v=1" data-core="/assets/bot-core.json?v=2"></script>
 </body>
 </html>
