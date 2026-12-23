@@ -246,6 +246,22 @@
    "followups": [
     "How do quotes work?"
    ]
+  },
+  {
+   "id": "n-lt-basement",
+   "patterns": [
+    "basement bathroom",
+    "bathroom in basement"
+   ],
+   "answer": "Basement plans need beam and duct heights, fixture locations and more. See our <a href=\"/basement-bathroom-littleton-co/\">Littleton basement bathroom guide</a>."
+  },
+  {
+   "id": "n-lt-trends",
+   "patterns": [
+    "bathroom trends",
+    "2026 trends"
+   ],
+   "answer": "Bigger, lower showers lead the 2026 numbers. See <a href=\"/bathroom-remodel-trends-littleton-co/\">which trends fit Littleton homes</a>."
   }
  ]
 }
