@@ -1473,6 +1473,8 @@ section { padding: clamp(70px, 9vw, 130px) 0; position: relative; }
 <style id="a11y-skip">.skip-link{position:absolute;left:-9999px;top:8px;z-index:10000;background:#fff;color:#0b3b3f;padding:10px 14px;border-radius:8px;font-weight:600}.skip-link:focus{left:12px}</style>
 <style id="a11y-fix">.cta-strip p,#estimator .wrap>p{color:#fff}nav[aria-label="Breadcrumb"] a,main p a,section p a,.wrap-tight p a,.wrap-tight li a{text-decoration:underline}</style>
 <style id="ux-dec23">.hero h1 .accent{color:#ff9b82}.service-card p a{color:#fff}.p-step:nth-child(2) .p-step-num{color:#062E2E}[style*="font-size: 11px"][style*="color: var(--coral)"]{color:#a92e15!important;font-size:13px!important}[style*="font-size: 11px"][style*="color: var(--gold)"]{color:#7a5a12!important;font-size:13px!important}@media(max-width:560px){.header-phone{justify-content:center}.header-phone::before{display:none}.hero-scroll-hint{display:none}}@media(max-height:900px){.hero-scroll-hint{display:none}}</style>
+<link rel="manifest" href="/site.webmanifest">
+<script src="/install.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -1658,7 +1660,7 @@ section { padding: clamp(70px, 9vw, 130px) 0; position: relative; }
         </div>
         <div class="captcha-row">
           <div class="captcha-q">Quick check: <b><span id="pCaptA">3</span> + <span id="pCaptB">4</span> = ?</b></div>
-          <input type="number" id="pCaptcha" name="Captcha Answer" required placeholder="Answer" autocomplete="off">
+          <input type="number" id="pCaptcha" name="Captcha Answer" required placeholder="Answer" autocomplete="off" aria-label="Answer">
         </div>
         <button type="submit" class="btn btn-primary form-submit">Book My Free Consultation</button>
         <div class="form-error" id="popupError"></div>
